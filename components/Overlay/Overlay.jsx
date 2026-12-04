@@ -36,7 +36,7 @@ export default function Overlay() {
       <header className="pointer-events-auto absolute inset-x-0 top-0 flex items-center justify-between px-6 py-6 md:px-10">
         <div className="flex items-center gap-5">
           <button aria-label="Back to start" onClick={() => goto(0)} className="text-lg opacity-80 hover:opacity-100">←</button>
-          <span className="font-display text-xl tracking-wide md:text-2xl">Maison Ardent</span>
+          <span className="font-display text-xl tracking-wide md:text-2xl">AR Raad</span>
         </div>
         <nav className="flex items-center gap-4 text-[10px] uppercase tracking-[0.2em] md:gap-6 md:text-[11px] md:tracking-[0.25em]">
           <button onClick={() => goto(lookP(0))} className="flex items-center gap-3">Index <span className="hidden h-px w-8 bg-cream/60 sm:block" /></button>
