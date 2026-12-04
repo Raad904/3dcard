@@ -1,5 +1,5 @@
 import "./globals.css";
-export const metadata = { title: "Maison Ardent — Autumn Tailoring", description: "An immersive 3D lookbook." };
+export const metadata = { title: "Made by Raad", description: "An immersive 3D lookbook." };
 export default function RootLayout({ children }) {
   return (
     <html lang="en">
